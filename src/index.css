@@ -1,0 +1,76 @@
+:root {
+  --bg-primary: #0b0b0f;
+  --bg-secondary: #14141c;
+  --color-primary: #e50914;
+  --text-primary: #ffffff;
+  --text-secondary: #b3b3b3;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.navbar {
+  background-color: var(--bg-secondary) !important;
+  padding: 18px 0;
+}
+
+.navbar-brand {
+  color: var(--color-primary) !important;
+  font-size: 1.7rem;
+  font-weight: bolder;
+  letter-spacing: 2px;
+}
+
+.nav-link {
+  color: var(--text-secondary) !important;
+  transition: color 0.3s ease;
+  font-weight: bold;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--text-primary) !important;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 450px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(90deg, #0b0b0f 0%, #14141c 60%, #1c1c27 100%);
+  padding: 80px 0;
+}
+
+.hero h1 {
+  max-width: 650px;
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin: 0 auto 20px;
+}
+
+.hero p {
+  max-width: 550px;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin: 0 auto 30px;
+}
+
+.hero .btn {
+  padding: 12px 28px;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+  background-color: var(--color-primary);
+  color: var(--text-primary);
+}
+
+.hero .btn:hover {
+  transform: scale(1.05);
+}

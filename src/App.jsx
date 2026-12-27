@@ -1,8 +1,12 @@
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+
 function App() {
   return (
     <>
-      <h1>Flixora</h1>
-      <p>Seu próximo filme começa aqui.</p>
+      <Navbar />
+
+      <Hero />
     </>
   );
 }
