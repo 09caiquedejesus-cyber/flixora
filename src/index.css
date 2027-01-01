@@ -74,3 +74,90 @@ body {
 .hero .btn:hover {
   transform: scale(1.05);
 }
+
+/* POPULAR MOVIES */
+
+.popular-movies {
+  padding: 50px 0;
+}
+
+.popular-movies h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.movie-card {
+  background-color: var(--bg-secondary);
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 100%;
+  transition: transform 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-8px);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+}
+
+.movie-card .card-body {
+  padding: 18px;
+}
+
+.movie-card .card-title {
+  color: var(--text-primary);
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.movie-rating {
+  color: #ffc107 !important;
+  font-weight: bold;
+}
+
+.movie-card .btn-danger {
+  background-color: var(--color-primary);
+  border: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.movie-card .btn-danger:hover {
+  background-color: #b00610;
+}
+
+/* MOVIE MODAL */
+
+.movie-modal {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid #292933;
+  border-radius: 12px;
+}
+
+.movie-modal .modal-header,
+.movie-modal .modal-footer {
+  border-color: #292933;
+}
+
+.movie-modal .modal-body {
+  color: var(--text-primary);
+  font-size: 1rem;
+  line-height: 1.8;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.modal-backdrop {
+  z-index: 1050;
+}
+
+.modal.d-block {
+  z-index: 1055;
+}

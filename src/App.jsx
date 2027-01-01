@@ -1,5 +1,6 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import PopularMovies from "./components/PopularMovies";
 
 function App() {
   return (
@@ -7,6 +8,8 @@ function App() {
       <Navbar />
 
       <Hero />
+
+      <PopularMovies />
     </>
   );
 }

@@ -10,3 +10,5 @@ const api = axios.create({
 });
 
 export default api;
+
+//https://api.themoviedb.org/3/movie/popular?api_key=5156f484418855a59edbfad81c3b7ac9&language=pt-BR
